@@ -1,0 +1,261 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f3f5f9;
+    color: #253047;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.navbar {
+    background: #17243a;
+    padding: 16px 0;
+    box-shadow: 0 2px 12px rgba(23, 36, 58, .12);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.main-content {
+    min-height: 80vh;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.page-header {
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    margin-bottom: 5px;
+}
+
+.page-header p {
+    color: #758096;
+}
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d6dce5;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #3975d5;
+}
+
+.field-error {
+    display: block;
+    color: #d93025;
+    margin-top: 6px;
+}
+
+.filter-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(23, 36, 58, .05);
+}
+
+.filter-form input {
+    flex: 2;
+    min-width: 180px;
+}
+
+.filter-form select {
+    flex: 1;
+    min-width: 130px;
+}
+
+.filter-form input,
+.filter-form select {
+    min-height: 42px;
+}
+
+.filter-form input:focus,
+.filter-form select:focus {
+    box-shadow: 0 0 0 3px rgba(50, 105, 200, .12);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(23, 36, 58, .05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #edf0f4;
+    text-align: left;
+}
+
+th {
+    background: #e9eef6;
+    color: #17243a;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 13px;
+    color: white;
+}
+
+.btn-primary { background: #3269c8; }
+.btn-secondary { background: #64748b; }
+.btn-info { background: #1595b5; }
+.btn-warning { background: #d99b27; }
+.btn-danger { background: #d94343; }
+.btn-success { background: #23945c; }
+
+.badge-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.badge-status.active {
+    background: #d8f5e5;
+    color: #147a43;
+}
+
+.badge-status.banned {
+    background: #ffe0e0;
+    color: #b42323;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.alert-success {
+    background: #d8f5e5;
+    color: #147a43;
+}
+
+.alert-danger {
+    background: #ffe0e0;
+    color: #a32121;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+}
+
+.pagination {
+    margin-top: 20px;
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+}
+
+.pagination-button {
+    display: inline-block;
+    padding: 9px 14px;
+    border-radius: 6px;
+    background: #3269c8;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.pagination-button:hover {
+    background: #2857a8;
+}
+
+.pagination-button.disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+.text-center {
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .filter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .form-card {
+        padding: 18px;
+    }
+}
